@@ -75,13 +75,38 @@ details ul{padding-left:20px}
   .grid.work{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:640px){
-  body{font-size:18px}
-  .grid,.grid.work{grid-template-columns:minmax(0,1fr)}
+  body{font-size:16px}
+  .wrap{padding:0 10px 16px}
+  header.top{padding-top:10px}
+  h1{font-size:22px;margin:0}
+  section{margin-top:8px}
+  .search-box{padding:10px;border-radius:12px}
+  .search-box label{font-size:15px;margin-bottom:6px}
+  #q{font-size:16px;padding:8px 10px;min-height:42px}
+  .row{flex-wrap:nowrap;gap:6px}
+  .row .btn.solid{min-height:42px;padding:6px 12px;font-size:15px}
+  .result{margin-top:8px;padding:10px}
+  .result h2{font-size:18px;margin-bottom:8px}
+  .toolbar{flex-direction:column;align-items:stretch;margin:8px 0 2px;gap:6px}
+  .group{flex-wrap:nowrap;width:100%;gap:6px}
+  .group .btn{flex:1 1 0;min-height:38px;padding:4px 6px;font-size:15px}
+  #range{font-size:16px;margin:2px 0}
+  .legend{font-size:13px;margin:2px 0 6px;gap:2px 10px}
+  .sw{width:12px;height:12px}
+  .grid,.grid.work{grid-template-columns:minmax(0,1fr);gap:8px}
   .grid.one{max-width:none}
-  .toolbar{flex-direction:column;align-items:stretch}
-  .group{justify-content:center}
-  .group .btn{flex:1 1 auto}
-  .btn{font-size:17px}
+  .day-head{padding:6px 10px}
+  .dn{font-size:14px}
+  .kl{font-size:14px}
+  .dd{font-size:19px}
+  .big .dd{font-size:24px}
+  .day-body{padding:8px 10px;gap:6px;font-size:15px}
+  .big .day-body{font-size:17px}
+  .seg{padding-left:8px;border-left-width:4px}
+  .night{padding-top:6px;font-size:14px}
+  details{margin-top:14px;padding:10px 12px;font-size:15px}
+  summary{font-size:16px}
+  .foot{font-size:13px;margin:8px 0 20px}
 }
 </style>
 </head>
